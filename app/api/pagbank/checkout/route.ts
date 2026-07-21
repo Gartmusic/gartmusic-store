@@ -26,9 +26,6 @@ console.log("Produtos recebidos:", produtos);
       body: JSON.stringify({
         reference_id: `PEDIDO_${pedidoId}`,
         items,
-        
-      
-        ],
       }),
     });
 
